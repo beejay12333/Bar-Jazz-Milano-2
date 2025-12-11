@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bar Jazz Milano - Prenota il tuo tavolo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Benvenuto al Bar Jazz Milano</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#eventi">Eventi</a></li>
+                <li><a href="#prenotazioni">Prenotazioni</a></li>
+                <li><a href="#contatti">Contatti</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Scopri l'atmosfera unica del nostro bar jazz a Milano!</h2>
+        <p>Situato nel cuore di Brera, il nostro bar offre un'esperienza unica con musica dal vivo, cocktails esclusivi e un'atmosfera calda e accogliente.</p>
+    </section>
+
+    <section id="menu">
+        <h2>Il nostro Menu</h2>
+        <p>Qui puoi trovare i piatti e le bevande che serviamo.</p>
+        <!-- Inserisci qui il menu -->
+    </section>
+
+    <section id="eventi">
+        <h2>Eventi Jazz</h2>
+        <p>Non perderti i nostri eventi dal vivo!</p>
+        <!-- Inserisci una lista degli eventi in programma -->
+    </section>
+
+    <section id="prenotazioni">
+        <h2>Prenota il tuo tavolo</h2>
+        <form action="prenotazione.php" method="POST">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+
+            <label for="data">Data:</label>
+            <input type="date" id="data" name="data" required><br>
+
+            <label for="orario">Orario:</label>
+            <input type="time" id="orario" name="orario" required><br>
+
+            <label for="persone">Numero di persone:</label>
+            <input type="number" id="persone" name="persone" min="1" required><br>
+
+            <input type="submit" value="Prenota">
+        </form>
+    </section>
+
+    <section id="contatti">
+        <h2>Contattaci</h2>
+        <p>Ci trovi a Milano, zona Brera.</p>
+        <p>Telefono: 123-456-7890</p>
+        <p>Email: info@barjazzmilano.it</p>
+        <p>Seguici sui nostri social:</p>
+        <ul>
+            <li><a href="https://facebook.com/BarJazzMilano">Facebook</a></li>
+            <li><a href="https://instagram.com/BarJazzMilano">Instagram</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Bar Jazz Milano. Tutti i diritti riservati.</p>
+    </footer>
+</body>
+</html>
